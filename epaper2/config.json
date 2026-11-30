@@ -1,0 +1,35 @@
+{
+  "schema": 2,
+  "refreshIntervalMs": 7200000,
+  "quoteCnUrl": "https://v1.hitokoto.cn/?encode=json&max_length=20&c=k&c=i",
+  "quoteEnUrl": "https://zenquotes.io/api/quotes/random",
+  "newsLid": "2510",
+  "newsNum": 20,
+  "newsEnabled": true,
+  "goldEnabled": true,
+  "lunarEnabled": true,
+  "airEnabled": true,
+  "alarmEnabled": true,
+  "otaEnabled": true,
+  "sources": [
+    { "base": "https://cdn.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@REPLACE_WITH_COMMIT_SHA/epaper2", "role": "primary" },
+    { "base": "https://YOUR_HOST/epaper2", "role": "backup" }
+  ],
+  "manifest": "manifest.json",
+  "ota": {
+    "firmware": "firmware.bin",
+    "check_interval_s": 86400
+  },
+  "cache": {
+    "nvs_fallback": true,
+    "stale_ok_s": 86400
+  },
+  "utility": {
+    "enabled": true,
+    "file": "utility.json"
+  },
+  "memo": {
+    "enabled": true,
+    "file": "memo.json"
+  }
+}
