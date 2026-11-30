@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "format": "bundle-v2",
+  "index": "index.txt",
+  "current": "bundle_0002.bin",
+  "frames": 165,
+  "sha256": "9B0F1C0A",
+  "note": "图包为 A/B 双槽整包，设备读 index.txt 定位当前 bundle；本 manifest 供管理页/人工查阅。"
+}
