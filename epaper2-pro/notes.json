@@ -5,8 +5,51 @@
     "取快递"
   ],
   "todo": [
-    { "text": "写周报", "done": 0 },
-    { "text": "修水龙头", "done": 1 },
-    { "text": "预约体检", "done": 0 }
+    {
+      "text": "修水龙头",
+      "done": 1
+    },
+    {
+      "text": "预约体检",
+      "done": 0
+    }
+  ],
+  "schema": 2,
+  "items": [
+    {
+      "id": "m-f1fab52a",
+      "kind": "memo",
+      "text": "买牛奶",
+      "done": 0,
+      "updated_at": null
+    },
+    {
+      "id": "m-f3bd2b0a",
+      "kind": "memo",
+      "text": "交电费",
+      "done": 0,
+      "updated_at": null
+    },
+    {
+      "id": "m-da78ca9a",
+      "kind": "memo",
+      "text": "取快递",
+      "done": 0,
+      "updated_at": null
+    },
+    {
+      "id": "t-0b8c7ffd",
+      "kind": "todo",
+      "text": "修水龙头",
+      "done": 1,
+      "updated_at": null
+    },
+    {
+      "id": "t-e4d013d4",
+      "kind": "todo",
+      "text": "预约体检",
+      "done": 0,
+      "updated_at": null
+    }
   ]
 }
