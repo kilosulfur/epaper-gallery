@@ -1,0 +1,39 @@
+{
+  "schema": 2,
+  "refreshIntervalMs": 7200000,
+  "quoteCnUrl": "https://v1.hitokoto.cn/?encode=json&max_length=20&c=k&c=i",
+  "quoteEnUrl": "https://zenquotes.io/api/quotes/random",
+  "newsLid": "2510",
+  "newsNum": 20,
+  "newsEnabled": true,
+  "goldEnabled": true,
+  "lunarEnabled": true,
+  "airEnabled": true,
+  "alarmEnabled": true,
+  "otaEnabled": true,
+  "sources": [
+    { "base": "https://cdn.jsdelivr.net/gh/kilosulfur/epaper-gallery@epaper2-pro-v1.0.0/epaper2-pro", "role": "primary" },
+    { "base": "https://YOUR_HOST/epaper2-pro", "role": "backup" }
+  ],
+  "manifest": "manifest.json",
+  "ota": {
+    "firmware": "firmware/v1.0.0.bin",
+    "check_interval_s": 86400
+  },
+  "cache": {
+    "nvs_fallback": true,
+    "stale_ok_s": 86400
+  },
+  "gallery": {
+    "index": "gallery/index.txt",
+    "manifest": "gallery/manifest.json"
+  },
+  "utility": {
+    "enabled": true,
+    "file": "utility.json"
+  },
+  "memo": {
+    "enabled": true,
+    "file": "notes.json"
+  }
+}
