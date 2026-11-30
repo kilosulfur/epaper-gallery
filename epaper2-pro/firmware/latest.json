@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "versionHex": 65536,
+  "file": "v1.0.0.bin",
+  "sha256": "70790e4943b89a9f5470ecc263ef25b803c0483d70b1ab06c0ec20a6f0473222",
+  "size": 1162976,
+  "note": "固件按版本独立存放，永不覆盖；回滚直接把 config.ota.firmware 指回旧版本即可。"
+}
